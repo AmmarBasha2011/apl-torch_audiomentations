@@ -1,20 +1,20 @@
 {
-  "name": "torch_audiomentations",
-  "package": "torch-audiomentations",
-  "version": "1.0.0",
-  "title": "مكتبة torch_audiomentations — مكتبة torch_audiomentations للغة APL للغة APL",
-  "description": "مكتبة torch_audiomentations للغة APL. كلمات عربية للغة APL تلف حزمة torch_audiomentations.",
-  "entry": "torch_audiomentations_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torch-audiomentations"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torch_audiomentations"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torch_audiomentations"
+ "name": "torch_audiomentations",
+ "package": "torch-audiomentations",
+ "version": "1.0.0",
+ "title": "مكتبة torch_audiomentations للغة APL",
+ "description": "مكتبة torch_audiomentations للغة APL. كلمات عربية للغة APL تلف حزمة torch_audiomentations.",
+ "entry": "torch_audiomentations_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torch-audiomentations"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torch_audiomentations"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torch_audiomentations"
 }
